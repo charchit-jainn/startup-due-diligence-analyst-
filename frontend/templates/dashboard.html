@@ -1,0 +1,258 @@
+{% extends "base.html" %}
+
+{% block title %}
+Dashboard
+{% endblock %}
+
+{% block content %}
+
+<section class="hero-section">
+
+    <div class="container">
+
+        <div class="hero-text text-center">
+
+            <span class="badge bg-primary mb-3 px-3 py-2">
+                AI Powered Startup Analysis
+            </span>
+
+            <h1>
+                Startup Due Diligence Platform
+            </h1>
+
+            <p>
+                Upload startup documents, interact with AI,
+                generate investor-ready reports,
+                and export professional PDFs.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container py-5">
+
+    <div class="row g-4">
+
+        <div class="col-lg-6">
+
+            <div class="feature-card">
+
+                <div class="icon-circle">
+                    <i class="fa-solid fa-upload"></i>
+                </div>
+
+                <h3>Upload Documents</h3>
+
+                <p>
+                    Upload startup pitch decks, business plans,
+                    financial statements or PDF documents.
+                </p>
+
+                <a href="/upload" class="btn btn-primary">
+                    Upload
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-6">
+
+            <div class="feature-card">
+
+                <div class="icon-circle">
+                    <i class="fa-solid fa-comments"></i>
+                </div>
+
+                <h3>AI Chat</h3>
+
+                <p>
+                    Ask questions regarding funding,
+                    risks, competitors,
+                    business model and financial health.
+                </p>
+
+                <a href="/chat" class="btn btn-primary">
+                    Chat
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-6">
+
+            <div class="feature-card">
+
+                <div class="icon-circle">
+                    <i class="fa-solid fa-file-lines"></i>
+                </div>
+
+                <h3>Generate Report</h3>
+
+                <p>
+                    Produce an AI-generated due diligence report
+                    with SWOT analysis,
+                    financials and investment recommendation.
+                </p>
+
+                <a href="/report" class="btn btn-primary">
+                    Generate
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-6">
+
+            <div class="feature-card">
+
+                <div class="icon-circle">
+                    <i class="fa-solid fa-file-pdf"></i>
+                </div>
+
+                <h3>Download PDF</h3>
+
+                <p>
+                    Export beautifully formatted
+                    investment reports ready for sharing.
+                </p>
+
+                <a href="/api/v1/report/pdf" class="btn btn-success">
+                    Download
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container pb-5">
+
+    <div class="row g-4">
+
+        <div class="col-md-3">
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                <h2>24</h2>
+
+                <p>Documents Processed</p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-chart-column"></i>
+
+                <h2>12</h2>
+
+                <p>Reports Generated</p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-comments"></i>
+
+                <h2>186</h2>
+
+                <p>AI Queries</p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <div class="stat-card">
+
+                <i class="fa-solid fa-bullseye"></i>
+
+                <h2>98%</h2>
+
+                <p>Response Accuracy</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container pb-5">
+
+    <div class="row g-4">
+
+        <div class="col-lg-7">
+
+            <div class="recent-card">
+
+                <h3>Recent Reports</h3>
+
+                <hr>
+
+                <ul class="list-group list-group-flush">
+
+                    <li class="list-group-item">
+                        EcoCart AI
+                        <span class="float-end text-muted">Today</span>
+                    </li>
+
+                    <li class="list-group-item">
+                        GreenTech
+                        <span class="float-end text-muted">Yesterday</span>
+                    </li>
+
+                    <li class="list-group-item">
+                        SolarX
+                        <span class="float-end text-muted">3 Days Ago</span>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="col-lg-5">
+
+            <div class="recent-card">
+
+                <h3>Quick Tips</h3>
+
+                <hr>
+
+                <p>Upload startup documents in PDF or DOCX format.</p>
+
+                <p>Chat with AI to validate business assumptions.</p>
+
+                <p>Generate reports before downloading PDFs.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+
+{% block title %}
+Upload Documents
+{% endblock %}
+
+{% block content %}
+
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h1>
+            Upload Startup Documents
+        </h1>
+
+        <p>
+            Upload startup files to build your AI knowledge base.
+        </p>
+
+    </div>
+
+    <div class="upload-card">
+
+        <form id="uploadForm">
+
+            <div
+                class="upload-area"
+                id="dropZone"
+            >
+
+                <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+
+                <h3>
+                    Drag & Drop Files Here
+                </h3>
+
+                <p>
+                    or
+                </p>
+
+                <button
+                    class="btn btn-primary"
+                    type="button"
+                    id="browseBtn"
+                >
+                    Browse Files
+                </button>
+
+                <input
+                    type="file"
+                    id="fileInput"
+                    name="file"
+                    hidden
+                >
+
+                <small class="text-muted mt-3 d-block">
+
+                    Supported:
+                    PDF • DOCX • TXT
+
+                </small>
+
+            </div>
+
+            <div
+                id="selectedFile"
+                class="mt-4"
+            ></div>
+
+            <div class="text-center mt-4">
+
+                <button
+                    class="btn btn-success"
+                    type="submit"
+                >
+
+                    Upload Document
+
+                </button>
+
+            </div>
+
+        </form>
+
+        <div
+            id="uploadResult"
+            class="mt-5"
+        ></div>
+
+    </div>
+
+</section>
+
+{% endblock %}

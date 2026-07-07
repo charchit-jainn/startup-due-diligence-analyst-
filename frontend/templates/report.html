@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+
+{% block title %}
+Startup Report
+{% endblock %}
+
+{% block content %}
+
+<section class="container py-5">
+
+    <div class="text-center mb-5">
+
+        <h1>
+            Startup Due Diligence Report
+        </h1>
+
+        <p class="text-muted">
+            AI Generated Investment Analysis
+        </p>
+
+        <button
+            id="generateReportBtn"
+            class="btn btn-primary mt-3"
+        >
+            Generate Report
+        </button>
+
+        <a
+            href="/api/v1/report/pdf"
+            class="btn btn-success mt-3 ms-2"
+        >
+            Download PDF
+        </a>
+
+    </div>
+
+    <div
+        id="loadingSpinner"
+        class="text-center my-5"
+        style="display:none;"
+    >
+
+        <div
+            class="spinner-border text-primary"
+            role="status"
+        ></div>
+
+        <p class="mt-3">
+
+            Generating AI Report...
+
+        </p>
+
+    </div>
+
+    <div id="reportContainer">
+
+    </div>
+
+</section>
+
+{% endblock %}
